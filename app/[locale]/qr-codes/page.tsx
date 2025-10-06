@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import QRCodeDisplay from '@/components/QRCodeDisplay';
 import { isAuthenticated as checkAuth, logout } from '@/lib/admin-auth';
 import jsPDF from 'jspdf';
@@ -21,6 +21,7 @@ export default function AdminQRCodesPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const locale = useLocale();
+  const t = useTranslations('admin.qrCodes');
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [loading, setLoading] = useState(true);
   const [artworks, setArtworks] = useState<Artwork[]>([]);
@@ -372,8 +373,8 @@ export default function AdminQRCodesPage() {
                 </svg>
               </button>
               <div>
-                <h1 className="text-2xl font-bold text-white uppercase tracking-wider">Codes QR</h1>
-                <p className="text-sm text-gray-400">Téléchargez et imprimez les codes QR des œuvres</p>
+                <h1 className="text-2xl font-bold text-white uppercase tracking-wider">{t('title')}</h1>
+                <p className="text-sm text-gray-400">{t('subtitle')}</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
@@ -407,7 +408,7 @@ export default function AdminQRCodesPage() {
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
-                Télécharger tout
+                {t('downloadAll')}
               </button>
             </div>
           </div>
@@ -419,7 +420,7 @@ export default function AdminQRCodesPage() {
         <div className="mb-8">
           <input
             type="text"
-            placeholder="Rechercher une œuvre par titre, ID ou catégorie..."
+            placeholder={t('searchPlaceholder')}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="w-full px-6 py-4 bg-gray-900 border border-gray-800 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent"
@@ -465,7 +466,7 @@ export default function AdminQRCodesPage() {
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
-                  Télécharger
+                  {t('download')}
                 </button>
                 <button
                   onClick={() => handlePrintQR(artwork.id, getTitle(artwork))}
@@ -474,13 +475,13 @@ export default function AdminQRCodesPage() {
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
                   </svg>
-                  Imprimer
+                  {t('print')}
                 </button>
               </div>
 
               <div className="mt-4 pt-4 border-t border-gray-800">
                 <p className="text-xs text-gray-500 text-center">
-                  Scanne vers: /artwork/{artwork.id}
+                  {t('scansTo')}: /artwork/{artwork.id}
                 </p>
               </div>
             </div>

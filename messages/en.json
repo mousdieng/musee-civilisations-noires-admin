@@ -235,11 +235,14 @@
       "saving": "Saving..."
     },
     "qrCodes": {
-      "title": "QR Codes Management",
+      "title": "QR Codes",
+      "subtitle": "Download and print QR codes for artworks",
       "generateAll": "Generate all QR codes",
       "download": "Download",
       "print": "Print",
       "downloadAll": "Download all",
+      "searchPlaceholder": "Search artwork by title, ID or category...",
+      "scansTo": "Scans to",
       "viewArtwork": "View artwork",
       "backToDashboard": "Back to dashboard",
       "noQRCodes": "No QR codes available"

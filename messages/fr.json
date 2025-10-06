@@ -235,11 +235,14 @@
       "saving": "Enregistrement..."
     },
     "qrCodes": {
-      "title": "Gestion des QR Codes",
+      "title": "Codes QR",
+      "subtitle": "Téléchargez et imprimez les codes QR des œuvres",
       "generateAll": "Générer tous les QR codes",
       "download": "Télécharger",
       "print": "Imprimer",
       "downloadAll": "Télécharger tout",
+      "searchPlaceholder": "Rechercher une œuvre par titre, ID ou catégorie...",
+      "scansTo": "Scanne vers",
       "viewArtwork": "Voir l'œuvre",
       "backToDashboard": "Retour au tableau de bord",
       "noQRCodes": "Aucun QR code disponible"

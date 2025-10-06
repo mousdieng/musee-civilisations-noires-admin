@@ -235,11 +235,14 @@
       "saving": "Dafay registre..."
     },
     "qrCodes": {
-      "title": "Gestion Kod QR yi",
+      "title": "Kod QR yi",
+      "subtitle": "Télécharge te imprimer kod QR yi ci liggéey yi",
       "generateAll": "Génère kod QR yi lépp",
       "download": "Télécharge",
       "print": "Imprimer",
       "downloadAll": "Télécharge lépp",
+      "searchPlaceholder": "Seet liggéey ci tur, ID walla xeet...",
+      "scansTo": "Scan ci",
       "viewArtwork": "Xool liggéey bi",
       "backToDashboard": "Dellu ci plateau",
       "noQRCodes": "Amul kod QR"
