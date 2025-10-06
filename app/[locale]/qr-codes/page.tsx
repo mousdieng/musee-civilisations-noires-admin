@@ -32,7 +32,7 @@ export default function AdminQRCodesPage() {
       const authenticated = await checkAuth();
 
       if (!authenticated) {
-        router.push(`/${locale}/admin/login`);
+        router.push(`/${locale}/login`);
       } else {
         setIsAuthenticated(true);
         await fetchArtworks();
@@ -364,7 +364,7 @@ export default function AdminQRCodesPage() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
               <button
-                onClick={() => router.push(`/${locale}/admin/dashboard`)}
+                onClick={() => router.push(`/${locale}/dashboard`)}
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

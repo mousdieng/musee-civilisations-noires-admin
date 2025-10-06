@@ -15,7 +15,7 @@ export default function AdminLoginPage() {
     setError('');
 
     try {
-      const response = await fetch('/api/admin/login', {
+      const response = await fetch('/api/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(credentials),
@@ -27,7 +27,7 @@ export default function AdminLoginPage() {
         // Store admin session data
         localStorage.setItem('adminUser', JSON.stringify(data.user));
         localStorage.setItem('adminSession', JSON.stringify(data.session));
-        router.push('/fr/admin/dashboard');
+        router.push('/fr/dashboard');
       } else {
         setError(data.error || 'Identifiants invalides');
       }

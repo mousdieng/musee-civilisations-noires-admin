@@ -153,5 +153,78 @@
     "back": "Back",
     "next": "Next",
     "close": "Close"
+  },
+  "admin": {
+    "login": {
+      "title": "Administration",
+      "subtitle": "Museum of Black Civilizations",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "loggingIn": "Signing in...",
+      "accessReserved": "Access reserved for museum administrators",
+      "invalidCredentials": "Invalid credentials",
+      "connectionError": "Connection error"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Welcome",
+      "totalArtworks": "Total artworks",
+      "activeQRCodes": "Active QR codes",
+      "recentActivity": "Recent activity",
+      "manageArtworks": "Manage artworks",
+      "manageQRCodes": "Manage QR codes",
+      "viewAll": "View all",
+      "logout": "Logout"
+    },
+    "artworks": {
+      "title": "Artworks Management",
+      "addNew": "Add artwork",
+      "edit": "Edit",
+      "delete": "Delete",
+      "search": "Search artwork...",
+      "noArtworks": "No artworks found",
+      "deleteConfirm": "Are you sure you want to delete this artwork?",
+      "saved": "Artwork saved successfully",
+      "deleted": "Artwork deleted successfully",
+      "error": "An error occurred"
+    },
+    "artworkForm": {
+      "basicInfo": "Basic information",
+      "name": "Artwork name",
+      "namePlaceholder": "e.g., Dogon Mask",
+      "culture": "Culture",
+      "culturePlaceholder": "e.g., Dogon",
+      "period": "Period",
+      "periodPlaceholder": "e.g., 19th century",
+      "origin": "Origin",
+      "originPlaceholder": "e.g., Mali",
+      "description": "Description",
+      "descriptionPlaceholder": "Detailed description of the artwork...",
+      "category": "Category",
+      "materials": "Materials",
+      "materialsPlaceholder": "e.g., Wood, metal",
+      "dimensions": "Dimensions",
+      "dimensionsPlaceholder": "e.g., 30 x 20 x 15 cm",
+      "media": "Media",
+      "image": "Image",
+      "audioGuide": "Audio guide",
+      "videoGuide": "Video guide",
+      "uploadImage": "Upload image",
+      "uploading": "Uploading...",
+      "save": "Save",
+      "cancel": "Cancel",
+      "saving": "Saving..."
+    },
+    "qrCodes": {
+      "title": "QR Codes Management",
+      "generateAll": "Generate all QR codes",
+      "download": "Download",
+      "print": "Print",
+      "downloadAll": "Download all",
+      "viewArtwork": "View artwork",
+      "backToDashboard": "Back to dashboard",
+      "noQRCodes": "No QR codes available"
+    }
   }
 }

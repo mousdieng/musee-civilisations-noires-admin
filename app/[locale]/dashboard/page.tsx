@@ -26,7 +26,7 @@ export default function AdminDashboard() {
       const authenticated = await checkAuth();
 
       if (!authenticated) {
-        router.push('/fr/admin/login');
+        router.push('/fr/login');
       } else {
         const user = getAdminUser();
         if (user) {
@@ -65,7 +65,7 @@ export default function AdminDashboard() {
 
   const handleLogout = async () => {
     await logout();
-    router.push('/fr/admin/login');
+    router.push('/fr/login');
   };
 
   const locales = [
@@ -193,7 +193,7 @@ export default function AdminDashboard() {
           <h2 className="text-xl font-bold text-white mb-4 uppercase tracking-wider">Actions rapides</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <Link
-              href={`/${locale}/admin/artworks`}
+              href={`/${locale}/artworks`}
               className="flex items-center justify-center gap-2 bg-yellow-400 text-black py-3 px-6 rounded-lg font-bold hover:bg-yellow-300 transition-colors uppercase tracking-wider"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -203,7 +203,7 @@ export default function AdminDashboard() {
             </Link>
 
             <Link
-              href={`/${locale}/admin/artworks`}
+              href={`/${locale}/artworks`}
               className="flex items-center justify-center gap-2 bg-gray-800 text-white py-3 px-6 rounded-lg font-bold hover:bg-gray-700 transition-colors uppercase tracking-wider"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -213,7 +213,7 @@ export default function AdminDashboard() {
             </Link>
 
             <Link
-              href={`/${locale}/admin/qr-codes`}
+              href={`/${locale}/qr-codes`}
               className="flex items-center justify-center gap-2 bg-gray-800 text-white py-3 px-6 rounded-lg font-bold hover:bg-gray-700 transition-colors uppercase tracking-wider"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -228,7 +228,7 @@ export default function AdminDashboard() {
         <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-xl font-bold text-white uppercase tracking-wider">Œuvres récentes</h2>
-            <Link href={`/${locale}/admin/artworks`} className="text-yellow-400 hover:text-yellow-300 text-sm font-medium">
+            <Link href={`/${locale}/artworks`} className="text-yellow-400 hover:text-yellow-300 text-sm font-medium">
               Voir tout →
             </Link>
           </div>
@@ -262,7 +262,7 @@ export default function AdminDashboard() {
                       <td className="py-3 px-4">
                         <div className="flex items-center gap-2">
                           <button
-                            onClick={() => router.push(`/${locale}/admin/artworks?edit=${artwork.id}`)}
+                            onClick={() => router.push(`/${locale}/artworks?edit=${artwork.id}`)}
                             className="text-yellow-400 hover:text-yellow-300 transition-colors cursor-pointer"
                             title="Modifier"
                           >
@@ -271,7 +271,7 @@ export default function AdminDashboard() {
                             </svg>
                           </button>
                           <button
-                            onClick={() => router.push(`/${locale}/admin/qr-codes?id=${artwork.id}`)}
+                            onClick={() => router.push(`/${locale}/qr-codes?id=${artwork.id}`)}
                             className="text-green-400 hover:text-green-300 transition-colors cursor-pointer"
                             title="Codes QR"
                           >

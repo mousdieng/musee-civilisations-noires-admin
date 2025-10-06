@@ -84,7 +84,7 @@ export default function ArtworksManagementPage() {
       const authenticated = await checkAuth();
 
       if (!authenticated) {
-        router.push(`/${locale}/admin/login`);
+        router.push(`/${locale}/login`);
       } else {
         const user = getAdminUser();
         if (user) {
@@ -145,7 +145,7 @@ export default function ArtworksManagementPage() {
 
   const handleLogout = async () => {
     await logout();
-    router.push(`/${locale}/admin/login`);
+    router.push(`/${locale}/login`);
   };
 
   const handleCreateArtwork = async (formData: any, files: FormData) => {
@@ -382,7 +382,7 @@ export default function ArtworksManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             <div className="flex items-center space-x-4">
-              <Link href={`/${locale}/admin/dashboard`} className="text-gray-400 hover:text-white">
+              <Link href={`/${locale}/dashboard`} className="text-gray-400 hover:text-white">
                 <ArrowLeft size={24} />
               </Link>
               <div>

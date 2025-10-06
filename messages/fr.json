@@ -153,5 +153,78 @@
     "back": "Retour",
     "next": "Suivant",
     "close": "Fermer"
+  },
+  "admin": {
+    "login": {
+      "title": "Administration",
+      "subtitle": "Musée des Civilisations Noires",
+      "email": "Email",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "loggingIn": "Connexion...",
+      "accessReserved": "Accès réservé aux administrateurs du musée",
+      "invalidCredentials": "Identifiants invalides",
+      "connectionError": "Erreur de connexion"
+    },
+    "dashboard": {
+      "title": "Tableau de Bord",
+      "welcome": "Bienvenue",
+      "totalArtworks": "Total des œuvres",
+      "activeQRCodes": "Codes QR actifs",
+      "recentActivity": "Activité récente",
+      "manageArtworks": "Gérer les œuvres",
+      "manageQRCodes": "Gérer les QR codes",
+      "viewAll": "Voir tout",
+      "logout": "Déconnexion"
+    },
+    "artworks": {
+      "title": "Gestion des Œuvres",
+      "addNew": "Ajouter une œuvre",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "search": "Rechercher une œuvre...",
+      "noArtworks": "Aucune œuvre trouvée",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette œuvre ?",
+      "saved": "Œuvre enregistrée avec succès",
+      "deleted": "Œuvre supprimée avec succès",
+      "error": "Une erreur s'est produite"
+    },
+    "artworkForm": {
+      "basicInfo": "Informations de base",
+      "name": "Nom de l'œuvre",
+      "namePlaceholder": "Ex: Masque Dogon",
+      "culture": "Culture",
+      "culturePlaceholder": "Ex: Dogon",
+      "period": "Période",
+      "periodPlaceholder": "Ex: XIXe siècle",
+      "origin": "Origine",
+      "originPlaceholder": "Ex: Mali",
+      "description": "Description",
+      "descriptionPlaceholder": "Description détaillée de l'œuvre...",
+      "category": "Catégorie",
+      "materials": "Matériaux",
+      "materialsPlaceholder": "Ex: Bois, métal",
+      "dimensions": "Dimensions",
+      "dimensionsPlaceholder": "Ex: 30 x 20 x 15 cm",
+      "media": "Médias",
+      "image": "Image",
+      "audioGuide": "Guide audio",
+      "videoGuide": "Guide vidéo",
+      "uploadImage": "Télécharger une image",
+      "uploading": "Téléchargement...",
+      "save": "Enregistrer",
+      "cancel": "Annuler",
+      "saving": "Enregistrement..."
+    },
+    "qrCodes": {
+      "title": "Gestion des QR Codes",
+      "generateAll": "Générer tous les QR codes",
+      "download": "Télécharger",
+      "print": "Imprimer",
+      "downloadAll": "Télécharger tout",
+      "viewArtwork": "Voir l'œuvre",
+      "backToDashboard": "Retour au tableau de bord",
+      "noQRCodes": "Aucun QR code disponible"
+    }
   }
 }

@@ -153,5 +153,78 @@
     "back": "Dellu",
     "next": "Ci topp",
     "close": "Tëj"
+  },
+  "admin": {
+    "login": {
+      "title": "Gestion",
+      "subtitle": "Mize yi Siwilisaasioŋ yu Ñuul",
+      "email": "Email",
+      "password": "Waxtu yàlla",
+      "submit": "Dugg",
+      "loggingIn": "Dafay dugg...",
+      "accessReserved": "Dugg bi nekk ci administrateur yi mize",
+      "invalidCredentials": "Mbind yu baax",
+      "connectionError": "Njumte ci connexion"
+    },
+    "dashboard": {
+      "title": "Plateau",
+      "welcome": "Dalal ak jamm",
+      "totalArtworks": "Liggéey yi lépp",
+      "activeQRCodes": "Kod QR yu bari",
+      "recentActivity": "Liggéey yu mujj",
+      "manageArtworks": "Gérer liggéey yi",
+      "manageQRCodes": "Gérer kod QR yi",
+      "viewAll": "Xool lépp",
+      "logout": "Génn"
+    },
+    "artworks": {
+      "title": "Gestion Liggéey yi",
+      "addNew": "Yokk liggéey",
+      "edit": "Soppi",
+      "delete": "Fey",
+      "search": "Seet liggéey...",
+      "noArtworks": "Amul liggéey",
+      "deleteConfirm": "Ndax nga xam ni danga bëgg fey liggéey bii?",
+      "saved": "Liggéey bi registre na ak njariñ",
+      "deleted": "Liggéey bi fey na",
+      "error": "Am na njumte"
+    },
+    "artworkForm": {
+      "basicInfo": "Xëtu-jëf yu njëkk",
+      "name": "Tur liggéey bi",
+      "namePlaceholder": "Misaal: Masque Dogon",
+      "culture": "Aadaa",
+      "culturePlaceholder": "Misaal: Dogon",
+      "period": "Waktu",
+      "periodPlaceholder": "Misaal: Téeméeraay 19",
+      "origin": "Soppi",
+      "originPlaceholder": "Misaal: Mali",
+      "description": "Melokaan",
+      "descriptionPlaceholder": "Melokaan bu baax ci liggéey bi...",
+      "category": "Xeet",
+      "materials": "Ay jëfandikoo",
+      "materialsPlaceholder": "Misaal: Garab, fer",
+      "dimensions": "Ay gàtt",
+      "dimensionsPlaceholder": "Misaal: 30 x 20 x 15 cm",
+      "media": "Média",
+      "image": "Nataal",
+      "audioGuide": "Guide audio",
+      "videoGuide": "Guide vidéo",
+      "uploadImage": "Yeb nataal",
+      "uploading": "Dafay yeb...",
+      "save": "Registre",
+      "cancel": "Taxaw",
+      "saving": "Dafay registre..."
+    },
+    "qrCodes": {
+      "title": "Gestion Kod QR yi",
+      "generateAll": "Génère kod QR yi lépp",
+      "download": "Télécharge",
+      "print": "Imprimer",
+      "downloadAll": "Télécharge lépp",
+      "viewArtwork": "Xool liggéey bi",
+      "backToDashboard": "Dellu ci plateau",
+      "noQRCodes": "Amul kod QR"
+    }
   }
 }
