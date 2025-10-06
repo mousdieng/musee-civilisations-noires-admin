@@ -201,8 +201,11 @@ curl https://VOTRE_URL.supabase.co/rest/v1/artworks \
 
 1. **Port** : L'app admin tourne sur le port **3001** en dev (3000 en production)
 2. **Langue par défaut** : Français (`/fr`)
-3. **Routes protégées** : Toutes sauf `/login` nécessitent auth
-4. **Relation client** : L'app client et admin partagent la même DB Supabase
+3. **Page d'accueil** :
+   - Non authentifié → Redirige vers `/fr/login`
+   - Authentifié → Redirige vers `/fr/dashboard`
+4. **Routes protégées** : Toutes sauf `/login` nécessitent auth
+5. **Relation client** : L'app client et admin partagent la même DB Supabase
 
 ## ✅ Application Prête !
 
