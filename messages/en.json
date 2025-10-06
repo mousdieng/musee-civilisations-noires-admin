@@ -245,7 +245,8 @@
       "scansTo": "Scans to",
       "viewArtwork": "View artwork",
       "backToDashboard": "Back to dashboard",
-      "noQRCodes": "No QR codes available"
+      "noQRCodes": "No QR codes available",
+      "logout": "Logout"
     }
   }
 }

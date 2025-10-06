@@ -245,7 +245,8 @@
       "scansTo": "Scan ci",
       "viewArtwork": "Xool liggéey bi",
       "backToDashboard": "Dellu ci plateau",
-      "noQRCodes": "Amul kod QR"
+      "noQRCodes": "Amul kod QR",
+      "logout": "Génn"
     }
   }
 }

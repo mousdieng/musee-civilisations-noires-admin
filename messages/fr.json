@@ -245,7 +245,8 @@
       "scansTo": "Scanne vers",
       "viewArtwork": "Voir l'œuvre",
       "backToDashboard": "Retour au tableau de bord",
-      "noQRCodes": "Aucun QR code disponible"
+      "noQRCodes": "Aucun QR code disponible",
+      "logout": "Déconnexion"
     }
   }
 }
