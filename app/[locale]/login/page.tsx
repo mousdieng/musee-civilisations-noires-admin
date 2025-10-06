@@ -2,9 +2,11 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 
 export default function AdminLoginPage() {
   const router = useRouter();
+  const t = useTranslations('admin.login');
   const [credentials, setCredentials] = useState({ email: '', password: '' });
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -48,8 +50,8 @@ export default function AdminLoginPage() {
             <div className="text-5xl font-serif italic text-yellow-400">MCN</div>
             <div className="h-px w-16 bg-yellow-400"></div>
           </div>
-          <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Administration</h1>
-          <p className="text-gray-400 mt-2">Musée des Civilisations Noires</p>
+          <h1 className="text-3xl font-bold text-white uppercase tracking-wider">{t('title')}</h1>
+          <p className="text-gray-400 mt-2">{t('subtitle')}</p>
         </div>
 
         {/* Login Form */}
@@ -63,7 +65,7 @@ export default function AdminLoginPage() {
 
             <div>
               <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-2">
-                Email
+                {t('email')}
               </label>
               <input
                 type="email"
@@ -78,7 +80,7 @@ export default function AdminLoginPage() {
 
             <div>
               <label htmlFor="password" className="block text-sm font-medium text-gray-300 mb-2">
-                Mot de passe
+                {t('password')}
               </label>
               <input
                 type="password"
@@ -95,13 +97,13 @@ export default function AdminLoginPage() {
               disabled={loading}
               className="w-full bg-yellow-400 text-black py-3 rounded-lg font-bold hover:bg-yellow-300 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed uppercase tracking-wider"
             >
-              {loading ? 'Connexion...' : 'Se connecter'}
+              {loading ? t('loggingIn') : t('submit')}
             </button>
           </form>
 
           <div className="mt-6 pt-6 border-t border-gray-800">
             <p className="text-xs text-gray-500 text-center">
-              Accès réservé aux administrateurs du musée
+              {t('accessReserved')}
             </p>
           </div>
         </div>
