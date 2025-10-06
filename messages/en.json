@@ -185,6 +185,7 @@
       "tableCategory": "Category",
       "tableCulture": "Culture",
       "tableActions": "Actions",
+      "edit": "Edit",
       "logout": "Logout"
     },
     "artworks": {

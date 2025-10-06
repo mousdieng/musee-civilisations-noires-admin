@@ -265,7 +265,7 @@ export default function AdminDashboard() {
                           <button
                             onClick={() => router.push(`/${locale}/artworks?edit=${artwork.id}`)}
                             className="text-yellow-400 hover:text-yellow-300 transition-colors cursor-pointer"
-                            title="Modifier"
+                            title={t('edit')}
                           >
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
@@ -274,7 +274,7 @@ export default function AdminDashboard() {
                           <button
                             onClick={() => router.push(`/${locale}/qr-codes?id=${artwork.id}`)}
                             className="text-green-400 hover:text-green-300 transition-colors cursor-pointer"
-                            title="Codes QR"
+                            title={t('qrCodes')}
                           >
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
