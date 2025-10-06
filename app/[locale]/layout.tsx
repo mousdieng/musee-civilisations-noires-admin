@@ -1,5 +1,8 @@
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
+import { notFound } from 'next/navigation';
+
+const locales = ['fr', 'en', 'wo'];
 
 export default async function AdminLayout({
   children,
@@ -9,10 +12,16 @@ export default async function AdminLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const messages = await getMessages({ locale });
+
+  // Validate locale
+  if (!locales.includes(locale)) {
+    notFound();
+  }
+
+  const messages = await getMessages();
 
   return (
-    <NextIntlClientProvider messages={messages} locale={locale}>
+    <NextIntlClientProvider messages={messages}>
       <div className="min-h-screen bg-black">
         {children}
       </div>
