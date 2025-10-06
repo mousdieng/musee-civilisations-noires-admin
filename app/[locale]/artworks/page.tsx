@@ -8,7 +8,7 @@ import ArtworkForm from '@/components/admin/ArtworkForm';
 import { isAuthenticated as checkAuth, logout, getAdminUser } from '@/lib/admin-auth';
 import { useToast } from '@/hooks/useToast';
 import Toast from '@/components/Toast';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 interface Artwork {
   id: string;
@@ -67,6 +67,7 @@ export default function ArtworksManagementPage() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const locale = useLocale();
+  const t = useTranslations('admin.artworks');
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [loading, setLoading] = useState(true);
   const [artworks, setArtworks] = useState<Artwork[]>([]);
@@ -336,7 +337,7 @@ export default function ArtworksManagementPage() {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-between mb-8">
             <h1 className="text-3xl font-bold text-white">
-              {editingArtwork ? '✏️ Modifier l\'œuvre' : '➕ Créer une nouvelle œuvre'}
+              {editingArtwork ? `✏️ ${t('editArtwork')}` : `➕ ${t('createArtwork')}`}
             </h1>
             <button
               onClick={() => {
@@ -386,7 +387,7 @@ export default function ArtworksManagementPage() {
                 <ArrowLeft size={24} />
               </Link>
               <div>
-                <h1 className="text-2xl font-bold text-white">Gestion des Œuvres</h1>
+                <h1 className="text-2xl font-bold text-white">{t('title')}</h1>
                 <p className="text-sm text-gray-400">{adminName}</p>
               </div>
             </div>
@@ -396,11 +397,11 @@ export default function ArtworksManagementPage() {
                 className="flex items-center gap-2 bg-yellow-400 text-black px-6 py-3 rounded-lg font-bold hover:bg-yellow-300 transition-colors"
               >
                 <Plus size={20} />
-                Nouvelle œuvre
+                {t('addNew')}
               </button>
 
               {/* Language Switcher */}
-              <div className="flex items-center gap-2 bg-gray-800 rounded-lg p-1">
+              <div className="flex items-center gap-2">
                 {(['fr', 'en', 'wo'] as const).map((lang) => {
                   const langLabel = lang === 'fr' ? 'FR' : lang === 'en' ? 'EN' : 'WO';
                   // Remove the current locale and add the new one
@@ -412,10 +413,10 @@ export default function ArtworksManagementPage() {
                     <Link
                       key={lang}
                       href={newPath}
-                      className={`px-3 py-1.5 rounded-md text-sm font-medium transition-colors ${
+                      className={`px-3 py-1.5 text-xs uppercase tracking-widest transition-all duration-300 border-b-2 ${
                         locale === lang
-                          ? 'bg-yellow-400 text-black'
-                          : 'text-gray-400 hover:text-white hover:bg-gray-700'
+                          ? 'text-yellow-400 border-yellow-400'
+                          : 'text-gray-500 border-transparent hover:text-gray-300 hover:border-gray-700'
                       }`}
                     >
                       {langLabel}
@@ -426,9 +427,12 @@ export default function ArtworksManagementPage() {
 
               <button
                 onClick={handleLogout}
-                className="text-gray-400 hover:text-white px-4 py-2"
+                className="flex items-center gap-2 px-4 py-2 bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition-colors"
               >
-                Déconnexion
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                </svg>
+                {t('logout')}
               </button>
             </div>
           </div>
@@ -445,7 +449,7 @@ export default function ArtworksManagementPage() {
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Rechercher une œuvre..."
+                placeholder={t('search')}
                 className="w-full pl-12 pr-4 py-3 bg-gray-900 border border-gray-800 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-yellow-400"
               />
             </div>
@@ -454,7 +458,7 @@ export default function ArtworksManagementPage() {
               onChange={(e) => setSelectedCategory(e.target.value)}
               className="px-6 py-3 bg-gray-900 border border-gray-800 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-yellow-400"
             >
-              <option value="">Toutes les catégories</option>
+              <option value="">{t('allCategories')}</option>
               {categories.map(cat => (
                 <option key={cat} value={cat}>{cat}</option>
               ))}
@@ -463,7 +467,7 @@ export default function ArtworksManagementPage() {
 
           <div className="flex items-center justify-between">
             <p className="text-gray-400">
-              {filteredArtworks.length} œuvre(s) trouvée(s)
+              {filteredArtworks.length} {t('artworksFound')}
             </p>
             {(searchTerm || selectedCategory) && (
               <button
@@ -544,7 +548,7 @@ export default function ArtworksManagementPage() {
                     className="flex-1 flex items-center justify-center gap-2 bg-gray-800 text-white px-4 py-2 rounded-lg hover:bg-gray-700 transition-colors"
                   >
                     <Edit size={16} />
-                    Modifier
+                    {t('edit')}
                   </button>
                   {deleteConfirm === artwork.id ? (
                     <div className="flex-1 flex gap-2">
@@ -578,11 +582,11 @@ export default function ArtworksManagementPage() {
         {filteredArtworks.length === 0 && (
           <div className="text-center py-16">
             <div className="text-6xl mb-4">🎨</div>
-            <h3 className="text-2xl font-bold text-white mb-2">Aucune œuvre trouvée</h3>
+            <h3 className="text-2xl font-bold text-white mb-2">{t('noArtworks')}</h3>
             <p className="text-gray-400 mb-6">
               {searchTerm || selectedCategory
-                ? 'Essayez de modifier vos critères de recherche'
-                : 'Commencez par créer votre première œuvre'}
+                ? t('tryDifferentSearch')
+                : t('createFirstArtwork')}
             </p>
             <button
               onClick={() => setShowForm(true)}

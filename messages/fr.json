@@ -190,15 +190,22 @@
     },
     "artworks": {
       "title": "Gestion des Œuvres",
-      "addNew": "Ajouter une œuvre",
+      "addNew": "Nouvelle œuvre",
       "edit": "Modifier",
       "delete": "Supprimer",
       "search": "Rechercher une œuvre...",
+      "allCategories": "Toutes les catégories",
+      "artworksFound": "œuvre(s) trouvée(s)",
       "noArtworks": "Aucune œuvre trouvée",
+      "tryDifferentSearch": "Essayez de modifier vos critères de recherche",
+      "createFirstArtwork": "Commencez par créer votre première œuvre",
+      "editArtwork": "Modifier l'œuvre",
+      "createArtwork": "Créer une nouvelle œuvre",
       "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette œuvre ?",
       "saved": "Œuvre enregistrée avec succès",
       "deleted": "Œuvre supprimée avec succès",
-      "error": "Une erreur s'est produite"
+      "error": "Une erreur s'est produite",
+      "logout": "Déconnexion"
     },
     "artworkForm": {
       "basicInfo": "Informations de base",

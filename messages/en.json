@@ -190,15 +190,22 @@
     },
     "artworks": {
       "title": "Artworks Management",
-      "addNew": "Add artwork",
+      "addNew": "New artwork",
       "edit": "Edit",
       "delete": "Delete",
       "search": "Search artwork...",
+      "allCategories": "All categories",
+      "artworksFound": "artwork(s) found",
       "noArtworks": "No artworks found",
+      "tryDifferentSearch": "Try changing your search criteria",
+      "createFirstArtwork": "Start by creating your first artwork",
+      "editArtwork": "Edit artwork",
+      "createArtwork": "Create new artwork",
       "deleteConfirm": "Are you sure you want to delete this artwork?",
       "saved": "Artwork saved successfully",
       "deleted": "Artwork deleted successfully",
-      "error": "An error occurred"
+      "error": "An error occurred",
+      "logout": "Logout"
     },
     "artworkForm": {
       "basicInfo": "Basic information",

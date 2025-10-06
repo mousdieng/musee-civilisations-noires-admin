@@ -190,15 +190,22 @@
     },
     "artworks": {
       "title": "Gestion Liggéey yi",
-      "addNew": "Yokk liggéey",
+      "addNew": "Liggéey bu bees",
       "edit": "Soppi",
       "delete": "Fey",
       "search": "Seet liggéey...",
+      "allCategories": "Xeet yi lépp",
+      "artworksFound": "liggéey yi ñu gis",
       "noArtworks": "Amul liggéey",
+      "tryDifferentSearch": "Jéema soppi sa seet",
+      "createFirstArtwork": "Tàmbalee ak yokk sa liggéey bu njëkk",
+      "editArtwork": "Soppi liggéey bi",
+      "createArtwork": "Yokk liggéey bu bees",
       "deleteConfirm": "Ndax nga xam ni danga bëgg fey liggéey bii?",
       "saved": "Liggéey bi registre na ak njariñ",
       "deleted": "Liggéey bi fey na",
-      "error": "Am na njumte"
+      "error": "Am na njumte",
+      "logout": "Génn"
     },
     "artworkForm": {
       "basicInfo": "Xëtu-jëf yu njëkk",
