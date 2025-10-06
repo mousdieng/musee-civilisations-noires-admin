@@ -108,7 +108,7 @@ export default function AdminDashboard() {
             <div className="flex items-center gap-4">
               <div className="text-3xl font-serif italic text-yellow-400">MCN</div>
               <div className="border-l border-gray-700 pl-4">
-                <h1 className="text-2xl font-bold text-white uppercase tracking-wider">Administration</h1>
+                <h1 className="text-2xl font-bold text-white uppercase tracking-wider">{t('administration')}</h1>
                 <p className="text-sm text-gray-400">{t('title')}</p>
               </div>
             </div>

@@ -167,6 +167,7 @@
       "connectionError": "Connection error"
     },
     "dashboard": {
+      "administration": "Administration",
       "title": "Artworks Management",
       "welcome": "Welcome",
       "totalArtworks": "Total artworks",

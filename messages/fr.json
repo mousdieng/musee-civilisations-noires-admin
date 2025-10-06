@@ -167,6 +167,7 @@
       "connectionError": "Erreur de connexion"
     },
     "dashboard": {
+      "administration": "Administration",
       "title": "Gestion des œuvres",
       "welcome": "Bienvenue",
       "totalArtworks": "Œuvres totales",

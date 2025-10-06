@@ -167,6 +167,7 @@
       "connectionError": "Njumte ci connexion"
     },
     "dashboard": {
+      "administration": "Gestion",
       "title": "Gestion liggéey yi",
       "welcome": "Dalal ak jamm",
       "totalArtworks": "Liggéey yi lépp",
