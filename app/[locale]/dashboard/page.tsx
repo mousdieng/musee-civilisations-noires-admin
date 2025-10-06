@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { isAuthenticated as checkAuth, logout, getAdminUser } from '@/lib/admin-auth';
 import { Artwork } from '@/types/artwork';
@@ -11,6 +11,7 @@ export default function AdminDashboard() {
   const router = useRouter();
   const pathname = usePathname();
   const locale = useLocale();
+  const t = useTranslations('admin.dashboard');
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [loading, setLoading] = useState(true);
   const [adminName, setAdminName] = useState('');
@@ -135,7 +136,7 @@ export default function AdminDashboard() {
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
                 </svg>
-                Déconnexion
+                {t('logout')}
               </button>
             </div>
           </div>
@@ -154,7 +155,7 @@ export default function AdminDashboard() {
               </div>
               <div>
                 <div className="text-3xl font-bold text-yellow-400">{stats.total}</div>
-                <div className="text-sm text-gray-400 uppercase tracking-wider">Œuvres totales</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wider">{t('totalArtworks')}</div>
               </div>
             </div>
           </div>
@@ -199,7 +200,7 @@ export default function AdminDashboard() {
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
               </svg>
-              Ajouter une œuvre
+              {t('addArtwork', { default: 'Ajouter une œuvre' })}
             </Link>
 
             <Link
@@ -209,7 +210,7 @@ export default function AdminDashboard() {
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 10h16M4 14h16M4 18h16" />
               </svg>
-              Gérer les œuvres
+              {t('manageArtworks')}
             </Link>
 
             <Link

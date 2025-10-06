@@ -169,9 +169,10 @@
     "dashboard": {
       "title": "Tableau de Bord",
       "welcome": "Bienvenue",
-      "totalArtworks": "Total des œuvres",
+      "totalArtworks": "Œuvres totales",
       "activeQRCodes": "Codes QR actifs",
       "recentActivity": "Activité récente",
+      "addArtwork": "Ajouter une œuvre",
       "manageArtworks": "Gérer les œuvres",
       "manageQRCodes": "Gérer les QR codes",
       "viewAll": "Voir tout",
