@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "title": "Mize yi Siwilisaasioŋ yu Ñuul | MCN",
+    "description": "Mize yi Siwilisaasioŋ yu Ñuul ci Ndakaaru dafay wone patrimoine bu Afrik ci liggéey yu aar, tarix ak patrimoine."
+  },
+  "nav": {
+    "home": "Kër",
+    "gallery": "Gàlëri",
+    "about": "Ci seen",
+    "scan": "Xoolal QR"
+  },
+  "home": {
+    "title": "Mize yi Siwilisaasioŋ yu Ñuul",
+    "subtitle": "Ndakaaru, Senegaal",
+    "description": "Dafay nañ réaliser li Léopold Sédar Senghor bu 1966, Mize yi Siwilisaasioŋ yu Ñuul dafay wone 18 000 liggéey ci patrimoine bu Afrik ak diaspora bu ñuul.",
+    "stats": {
+      "space": "Espace bu Mize",
+      "artifacts": "Liggéey",
+      "inaugurated": "Inaugurated"
+    },
+    "cta": {
+      "gallery": "Xool Gàlëri Bi",
+      "about": "Jàng Lu Gën Bari"
+    },
+    "about": {
+      "title": "Li Senghor Xalat Dafay Dëkk",
+      "paragraph1": "Mize yi Siwilisaasioŋ yu Ñuul dafay soxla li Léopold Sédar Senghor xalat, ñépp bu njëkk bi Senegaal, poète te pionnier bu mouvement bu Négritude. Bu annoncer ci 1966 ci Premier Festival Mondial des Arts Nègres, li xalat bi dafay jot 50 at ngir réaliser.",
+      "paragraph2": "Bu inaugurated ci 6 Desaambar 2018, mize bi dafay témoigner contribution bu Afrik ci patrimoine mondial, dafay wone taariix bu àmm solo yu siwilisaasioŋ yu ñuul ci Afrik ba ci Amérique.",
+      "learnMore": "Xam Lu Bari",
+      "architecture": {
+        "title": "Architecture Circulaire",
+        "description": "Inspirée ci structures africaines traditionnelles: cases à impluvium yu Casamance ak ruines bu Grand Zimbabwe"
+      },
+      "decolonizing": {
+        "title": "Décoloniser Xam-xam",
+        "description": "Benn point focal ngir discussions ci dellu patrimoine culturel - 95% yu liggéey yu Afrik dañu dëkk ci bërëb continent bi"
+      },
+      "collection": {
+        "title": "Collection Panafricaine",
+        "description": "Liggéey ci Burkina Faso, Mali, Haïti, Cuba ak ci yëpp Afrik ak diaspora bi"
+      }
+    },
+    "featured": {
+      "title": "Liggéey yi Vedette",
+      "subtitle": "Xam seen collection bu exceptionnel"
+    },
+    "features": {
+      "title": "Fonctionnalités",
+      "video": {
+        "title": "Guides Vidéo",
+        "description": "Gis liggéey yi ci vidéo yu am solo xalaat"
+      },
+      "multilingual": {
+        "title": "Multilingue",
+        "description": "Contenu am ci français, anglais ak wolof"
+      },
+      "audio": {
+        "title": "Guides Audio",
+        "description": "Déggal descriptions ngir am benn expérience immersive"
+      }
+    }
+  },
+  "gallery": {
+    "title": "Seen Collection",
+    "subtitle": "Xool liggéey yi ak patrimoine bu Afrik",
+    "search": "Seet benn liggéey...",
+    "filter": "Filtre",
+    "noResults": "Amul liggéey",
+    "sortBy": "Trier ci:",
+    "mostRecent": "Yi gën-gu yomb",
+    "nameAZ": "Tùr A-Z",
+    "nameZA": "Tùr Z-A",
+    "resultsFound": "solo(yi) gis",
+    "artworks": "Liggéey",
+    "loadingGallery": "Dafay sollte gàlëri bi...",
+    "tryDifferentSearch": "Jéema ak benn seet wuute",
+    "clearSearch": "Fey seet bi"
+  },
+  "artwork": {
+    "details": "Ay leeral",
+    "history": "Taariix",
+    "culture": "Àdduna",
+    "period": "Jamono",
+    "origin": "Bërëb",
+    "materials": "Ay jumtukaay",
+    "dimensions": "Ndimbël",
+    "listenAudio": "Déggal",
+    "stopAudio": "Taxawal",
+    "share": "Weccal",
+    "viewIn3D": "Xool ci 3D"
+  },
+  "scanner": {
+    "title": "Xoolal Liggéey",
+    "instruction": "Dox QR code bi ci biir kadër",
+    "scanning": "Dafay xoolal...",
+    "success": "Gis na liggéey!",
+    "error": "Njumte ci xoolal. Jéema koy."
+  },
+  "about": {
+    "title": "Ci Seen",
+    "vision": {
+      "title": "Li Senghor Xalat",
+      "paragraph1": "Mize yi Siwilisaasioŋ yu Ñuul dafay soxla li Léopold Sédar Senghor xalat, ñépp bu njëkk bi Senegaal, poète te philosophe. Ci 1966, ci Premier Festival Mondial des Arts Nègres, Senghor annoncer na li mu xalat ci benn mize ngir siwilisaasioŋ yu ñuul ci continent bu Afrik.",
+      "paragraph2": "Bu inaugurated ci 6 Desaambar 2018, 50 at ci ginaaw li mu xalat, mize bi dafay réaliser li xalat bi ci creating benn espace bi Afrik dafay présenter histoire bi ak arts yi, raconted ci Africains ngir Africains ak àdduna yëpp."
+    },
+    "mission": {
+      "title": "Mission ak Négritude",
+      "paragraph1": "Mize bi dañu ko conçu ngir mettre ci lumière \"contribution bu Afrik ci patrimoine culturel ak scientifique mondial\". Dafay s'inscrire ci mouvement bu Négritude, défini ci Senghor kon \"simple reconnaissance bu fait d'être ñuul ak acceptation ci fait bi, seen destinée bu personnes ñuul, seen histoire ak seen culture\".",
+      "paragraph2": "Ak benn collection bu 18 000 pièces, mize bi dafay présenter histoire yi siwilisaasioŋ yu ñuul ci àdduna yëpp, incluant communautés africaines yu Amériques ci traite négrière, ak art contemporain bu continent bi.",
+      "paragraph3": "Mize bi dafay jouer benn rôle clé ci conversation internationale ci dellu patrimoine culturel ci Afrik, xam ne ba 95% yu patrimoine culturel bu Afrik dañu ko am ci bërëb Afrik."
+    },
+    "cards": {
+      "architecture": {
+        "title": "Architecture",
+        "description": "Benn bâtiment circulaire moderne bu 15 000 m² ak 5 000 m² yu espaces d'exposition.",
+        "detail": "Design inspiré ci structures traditionnelles africaines: cases à impluvium yu Casamance ak ruines bu Grand Zimbabwe."
+      },
+      "collections": {
+        "title": "Collections",
+        "description": "18 000 pièces incluant masques traditionnels, sculptures, ak art contemporain africain.",
+        "detail": "Liggéey ci Burkina Faso, Mali, Haïti, Cuba ak ci yëpp Afrik ak diaspora bi."
+      },
+      "history": {
+        "title": "Histoire",
+        "description": "Projet annoncé ci 2009, première pierre posée ci 2011.",
+        "detail": "Construction ci 2013 ba 2015, financée ci Chine (34 millions dollars). Ouverture officielle ci 6 Desaambar 2018."
+      },
+      "decolonization": {
+        "title": "Décolonisation",
+        "description": "Leader mondial ci débat ci dellu patrimoine culturel bu Afrik.",
+        "detail": "Benn espace bi connaissances dañu décolonisées te histoire bu Afrik racontée ci Africains."
+      }
+    },
+    "digitalProject": {
+      "title": "Projet Digital - Hackathon Dakar Slush'D 2025",
+      "paragraph1": "Plateforme digital bi dañu développer ci cadre bu Hackathon organisé ci Senstartup ci partenariat ak Mize yi Siwilisaasioŋ yu Ñuul ci Dakar Slush'D 2025.",
+      "paragraph2": "Objectif bi dafa rendre patrimoine culturel bu Afrik accessible ci yëpp ci numérique, ci offering benn expérience enrichie ak interactive ci liggéey yi exposées."
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "address": "Route de la Corniche Ouest",
+    "city": "Ndakaaru, Senegaal",
+    "phone": "Tel: +221 33 849 00 00",
+    "hours": "Waxtu",
+    "weekdays": "Altine - Àjjuma: 9h - 18h",
+    "weekends": "Gaawu - Dibéer: 10h - 19h",
+    "copyright": "Mize yi Siwilisaasioŋ yu Ñuul. Développé ngir Dakar Slush'D Hackathon."
+  },
+  "common": {
+    "loading": "Dafay sollte...",
+    "error": "Am na njumte",
+    "back": "Dellu",
+    "next": "Ci topp",
+    "close": "Tëj"
+  }
+}

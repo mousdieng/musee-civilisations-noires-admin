@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "title": "Museum of Black Civilizations | MCN",
+    "description": "The Museum of Black Civilizations in Dakar celebrates African cultural heritage through its collections of art, history, and heritage."
+  },
+  "nav": {
+    "home": "Home",
+    "gallery": "Gallery",
+    "about": "About",
+    "scan": "Scan QR"
+  },
+  "home": {
+    "title": "Museum of Black Civilizations",
+    "subtitle": "Dakar, Senegal",
+    "description": "Realizing Léopold Sédar Senghor's vision from 1966, the Museum of Black Civilizations showcases 18,000 pieces celebrating African heritage and the global Black diaspora.",
+    "stats": {
+      "space": "Museum Space",
+      "artifacts": "Artifacts",
+      "inaugurated": "Inaugurated"
+    },
+    "cta": {
+      "gallery": "Explore Gallery",
+      "about": "Learn More"
+    },
+    "about": {
+      "title": "Senghor's Vision Realized",
+      "paragraph1": "The Museum of Black Civilizations embodies the dream of Léopold Sédar Senghor, Senegal's first president, poet, and pioneer of the Négritude movement. Announced in 1966 during the First World Festival of Black Arts, this vision took over 50 years to realize.",
+      "paragraph2": "Inaugurated on December 6, 2018, the museum stands as a testament to Africa's contribution to world heritage, showcasing the rich history of Black civilizations from Africa to the Americas.",
+      "learnMore": "Learn More",
+      "architecture": {
+        "title": "Circular Architecture",
+        "description": "Inspired by traditional African structures: the impluvium huts of Casamance and Great Zimbabwe ruins"
+      },
+      "decolonizing": {
+        "title": "Decolonizing Knowledge",
+        "description": "A focal point for discussions on returning cultural heritage - 95% of Africa's artifacts remain outside the continent"
+      },
+      "collection": {
+        "title": "Pan-African Collection",
+        "description": "Works from Burkina Faso, Mali, Haiti, Cuba, and throughout Africa and the diaspora"
+      }
+    },
+    "featured": {
+      "title": "Featured Artworks",
+      "subtitle": "Discover our exceptional collection"
+    },
+    "features": {
+      "title": "Features",
+      "video": {
+        "title": "Video Guides",
+        "description": "Discover artworks through detailed explanatory videos"
+      },
+      "multilingual": {
+        "title": "Multilingual",
+        "description": "Content available in French, English and Wolof"
+      },
+      "audio": {
+        "title": "Audio Guides",
+        "description": "Listen to descriptions for an immersive experience"
+      }
+    }
+  },
+  "gallery": {
+    "title": "Our Collection",
+    "subtitle": "Explore African artworks and cultural treasures",
+    "search": "Search for an artwork...",
+    "filter": "Filter",
+    "noResults": "No artworks found",
+    "sortBy": "Sort by:",
+    "mostRecent": "Most Recent",
+    "nameAZ": "Name A-Z",
+    "nameZA": "Name Z-A",
+    "resultsFound": "result(s) found",
+    "artworks": "Artwork(s)",
+    "loadingGallery": "Loading gallery...",
+    "tryDifferentSearch": "Try a different search",
+    "clearSearch": "Clear search"
+  },
+  "artwork": {
+    "details": "Details",
+    "history": "History",
+    "culture": "Culture",
+    "period": "Period",
+    "origin": "Origin",
+    "materials": "Materials",
+    "dimensions": "Dimensions",
+    "listenAudio": "Listen to description",
+    "stopAudio": "Stop audio",
+    "share": "Share",
+    "viewIn3D": "View in 3D"
+  },
+  "scanner": {
+    "title": "Scan an Artwork",
+    "instruction": "Position the QR code within the frame",
+    "scanning": "Scanning...",
+    "success": "Artwork detected!",
+    "error": "Scan error. Please try again."
+  },
+  "about": {
+    "title": "About",
+    "vision": {
+      "title": "Senghor's Vision",
+      "paragraph1": "The Museum of Black Civilizations embodies the dream of Léopold Sédar Senghor, Senegal's first president, poet and philosopher. As early as 1966, during the First World Festival of Black Arts, Senghor announced his vision of a museum dedicated to Black civilizations on the African continent.",
+      "paragraph2": "Inaugurated on December 6, 2018, more than 50 years after its conception, the museum realizes this vision by creating a space where Africa presents its history and arts, told by Africans for Africans and the whole world."
+    },
+    "mission": {
+      "title": "Mission and Negritude",
+      "paragraph1": "The museum was designed to highlight \"Africa's contribution to world cultural and scientific heritage\". It is part of the Negritude movement, defined by Senghor as \"the simple recognition of the fact of being Black and the acceptance of this fact, of our destiny as Black people, of our history and our culture.\"",
+      "paragraph2": "With a collection of 18,000 pieces, the museum presents the history of Black civilizations around the world, including African communities in the Americas from the slave trade, as well as contemporary art from the continent.",
+      "paragraph3": "The museum plays a key role in the international conversation about returning cultural heritage to Africa, knowing that up to 95% of African cultural heritage is held outside Africa."
+    },
+    "cards": {
+      "architecture": {
+        "title": "Architecture",
+        "description": "A modern circular building of 15,000 m² including 5,000 m² of exhibition space.",
+        "detail": "Design inspired by traditional African structures: the impluvium huts of Casamance and the ruins of Great Zimbabwe."
+      },
+      "collections": {
+        "title": "Collections",
+        "description": "18,000 pieces including traditional masks, sculptures, and contemporary African art.",
+        "detail": "Works from Burkina Faso, Mali, Haiti, Cuba and throughout Africa and its diaspora."
+      },
+      "history": {
+        "title": "History",
+        "description": "Project announced in 2009, first stone laid in 2011.",
+        "detail": "Construction from 2013 to 2015, financed by China ($34 million). Official opening on December 6, 2018."
+      },
+      "decolonization": {
+        "title": "Decolonization",
+        "description": "World leader in the debate on returning African cultural heritage.",
+        "detail": "A space where knowledge is decolonized and African history is told by Africans."
+      }
+    },
+    "digitalProject": {
+      "title": "Digital Project - Dakar Slush'D 2025 Hackathon",
+      "paragraph1": "This digital platform was developed as part of the Hackathon organized by Senstartup in partnership with the Museum of Black Civilizations during Dakar Slush'D 2025.",
+      "paragraph2": "The goal is to make African cultural heritage accessible to as many people as possible through digital technology, offering an enriched and interactive experience around the exhibited works."
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "address": "Route de la Corniche Ouest",
+    "city": "Dakar, Senegal",
+    "phone": "Tel: +221 33 849 00 00",
+    "hours": "Hours",
+    "weekdays": "Monday - Friday: 9am - 6pm",
+    "weekends": "Saturday - Sunday: 10am - 7pm",
+    "copyright": "Museum of Black Civilizations. Developed for Dakar Slush'D Hackathon."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close"
+  }
+}

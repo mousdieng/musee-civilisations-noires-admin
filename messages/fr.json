@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "title": "Musée des Civilisations Noires | MCN",
+    "description": "Le Musée des Civilisations Noires de Dakar célèbre l'héritage culturel africain à travers ses collections d'art, d'histoire et de patrimoine."
+  },
+  "nav": {
+    "home": "Accueil",
+    "gallery": "Galerie",
+    "about": "À propos",
+    "scan": "Scanner QR"
+  },
+  "home": {
+    "title": "Musée des Civilisations Noires",
+    "subtitle": "Dakar, Sénégal",
+    "description": "Réalisant la vision de Léopold Sédar Senghor de 1966, le Musée des Civilisations Noires présente 18 000 pièces célébrant le patrimoine africain et la diaspora noire mondiale.",
+    "stats": {
+      "space": "Espace du Musée",
+      "artifacts": "Objets",
+      "inaugurated": "Inauguré"
+    },
+    "cta": {
+      "gallery": "Explorer la Galerie",
+      "about": "En Savoir Plus"
+    },
+    "about": {
+      "title": "La Vision de Senghor Réalisée",
+      "paragraph1": "Le Musée des Civilisations Noires incarne le rêve de Léopold Sédar Senghor, premier président du Sénégal, poète et pionnier du mouvement de la Négritude. Annoncée en 1966 lors du Premier Festival Mondial des Arts Nègres, cette vision a pris plus de 50 ans à se réaliser.",
+      "paragraph2": "Inauguré le 6 décembre 2018, le musée témoigne de la contribution de l'Afrique au patrimoine mondial, mettant en valeur la riche histoire des civilisations noires d'Afrique aux Amériques.",
+      "learnMore": "En Savoir Plus",
+      "architecture": {
+        "title": "Architecture Circulaire",
+        "description": "Inspirée des structures africaines traditionnelles : les cases à impluvium de Casamance et les ruines du Grand Zimbabwe"
+      },
+      "decolonizing": {
+        "title": "Décoloniser les Savoirs",
+        "description": "Un point focal pour les discussions sur le retour du patrimoine culturel - 95% des objets africains restent hors du continent"
+      },
+      "collection": {
+        "title": "Collection Panafricaine",
+        "description": "Œuvres du Burkina Faso, du Mali, d'Haïti, de Cuba et de toute l'Afrique et la diaspora"
+      }
+    },
+    "featured": {
+      "title": "Œuvres en Vedette",
+      "subtitle": "Découvrez notre collection exceptionnelle"
+    },
+    "features": {
+      "title": "Fonctionnalités",
+      "video": {
+        "title": "Guides Vidéo",
+        "description": "Découvrez les œuvres à travers des vidéos explicatives détaillées"
+      },
+      "multilingual": {
+        "title": "Multilingue",
+        "description": "Contenu disponible en français, anglais et wolof"
+      },
+      "audio": {
+        "title": "Guides Audio",
+        "description": "Écoutez les descriptions pour une expérience immersive"
+      }
+    }
+  },
+  "gallery": {
+    "title": "Notre Collection",
+    "subtitle": "Explorez les œuvres et trésors culturels africains",
+    "search": "Rechercher une œuvre...",
+    "filter": "Filtrer",
+    "noResults": "Aucune œuvre trouvée",
+    "sortBy": "Trier par:",
+    "mostRecent": "Plus récent",
+    "nameAZ": "Nom A-Z",
+    "nameZA": "Nom Z-A",
+    "resultsFound": "résultat(s) trouvé(s)",
+    "artworks": "Œuvre(s)",
+    "loadingGallery": "Chargement de la galerie...",
+    "tryDifferentSearch": "Essayez une recherche différente",
+    "clearSearch": "Effacer la recherche"
+  },
+  "artwork": {
+    "details": "Détails",
+    "history": "Histoire",
+    "culture": "Culture",
+    "period": "Période",
+    "origin": "Origine",
+    "materials": "Matériaux",
+    "dimensions": "Dimensions",
+    "listenAudio": "Écouter la description",
+    "stopAudio": "Arrêter l'audio",
+    "share": "Partager",
+    "viewIn3D": "Voir en 3D"
+  },
+  "scanner": {
+    "title": "Scanner une Œuvre",
+    "instruction": "Positionnez le QR code dans le cadre",
+    "scanning": "Scan en cours...",
+    "success": "Œuvre détectée !",
+    "error": "Erreur de scan. Veuillez réessayer."
+  },
+  "about": {
+    "title": "À Propos",
+    "vision": {
+      "title": "La Vision de Senghor",
+      "paragraph1": "Le Musée des Civilisations Noires incarne le rêve de Léopold Sédar Senghor, premier président du Sénégal, poète et philosophe. Dès 1966, lors du Premier Festival Mondial des Arts Nègres, Senghor annonça sa vision d'un musée dédié aux civilisations noires sur le continent africain.",
+      "paragraph2": "Inauguré le 6 décembre 2018, plus de 50 ans après sa conception, le musée réalise cette vision en créant un espace où l'Afrique présente son histoire et ses arts, racontés par les Africains pour les Africains et le monde entier."
+    },
+    "mission": {
+      "title": "Mission et Négritude",
+      "paragraph1": "Le musée a été conçu pour mettre en lumière \"la contribution de l'Afrique au patrimoine culturel et scientifique mondial\". Il s'inscrit dans le mouvement de la Négritude, défini par Senghor comme \"la simple reconnaissance du fait d'être noir et l'acceptation de ce fait, de notre destinée de personnes noires, de notre histoire et de notre culture\".",
+      "paragraph2": "Avec une collection de 18 000 pièces, le musée présente l'histoire des civilisations noires à travers le monde, incluant les communautés africaines des Amériques issues de la traite négrière, ainsi que l'art contemporain du continent.",
+      "paragraph3": "Le musée joue un rôle clé dans la conversation internationale sur le retour en Afrique du patrimoine culturel, sachant que jusqu'à 95% du patrimoine culturel africain est détenu en dehors de l'Afrique."
+    },
+    "cards": {
+      "architecture": {
+        "title": "Architecture",
+        "description": "Un bâtiment circulaire moderne de 15 000 m² dont 5 000 m² d'espaces d'exposition.",
+        "detail": "Design inspiré des structures traditionnelles africaines : les cases à impluvium de Casamance et les ruines du Grand Zimbabwe."
+      },
+      "collections": {
+        "title": "Collections",
+        "description": "18 000 pièces incluant masques traditionnels, sculptures, et art contemporain africain.",
+        "detail": "Des œuvres du Burkina Faso, Mali, Haïti, Cuba et de toute l'Afrique et sa diaspora."
+      },
+      "history": {
+        "title": "Histoire",
+        "description": "Projet annoncé en 2009, première pierre posée en 2011.",
+        "detail": "Construction de 2013 à 2015, financée par la Chine (34 millions de dollars). Ouverture officielle le 6 décembre 2018."
+      },
+      "decolonization": {
+        "title": "Décolonisation",
+        "description": "Leader mondial du débat sur le retour du patrimoine culturel africain.",
+        "detail": "Un espace où les connaissances sont décolonisées et l'histoire africaine est racontée par les Africains."
+      }
+    },
+    "digitalProject": {
+      "title": "Projet Digital - Hackathon Dakar Slush'D 2025",
+      "paragraph1": "Cette plateforme digitale a été développée dans le cadre du Hackathon organisé par Senstartup en partenariat avec le Musée des Civilisations Noires lors du Dakar Slush'D 2025.",
+      "paragraph2": "L'objectif est de rendre le patrimoine culturel africain accessible au plus grand nombre grâce au numérique, en offrant une expérience enrichie et interactive autour des œuvres exposées."
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "address": "Route de la Corniche Ouest",
+    "city": "Dakar, Sénégal",
+    "phone": "Tél: +221 33 849 00 00",
+    "hours": "Horaires",
+    "weekdays": "Lundi - Vendredi: 9h - 18h",
+    "weekends": "Samedi - Dimanche: 10h - 19h",
+    "copyright": "Musée des Civilisations Noires. Développé pour Dakar Slush'D Hackathon."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "back": "Retour",
+    "next": "Suivant",
+    "close": "Fermer"
+  }
+}
