@@ -167,15 +167,23 @@
       "connectionError": "Erreur de connexion"
     },
     "dashboard": {
-      "title": "Tableau de Bord",
+      "title": "Gestion des œuvres",
       "welcome": "Bienvenue",
       "totalArtworks": "Œuvres totales",
-      "activeQRCodes": "Codes QR actifs",
-      "recentActivity": "Activité récente",
+      "featuredArtworks": "Œuvres vedettes",
+      "categories": "Catégories",
+      "quickActions": "Actions rapides",
+      "recentArtworks": "Œuvres récentes",
       "addArtwork": "Ajouter une œuvre",
       "manageArtworks": "Gérer les œuvres",
       "manageQRCodes": "Gérer les QR codes",
+      "qrCodes": "Codes QR",
       "viewAll": "Voir tout",
+      "tableId": "ID",
+      "tableTitle": "Titre",
+      "tableCategory": "Catégorie",
+      "tableCulture": "Culture",
+      "tableActions": "Actions",
       "logout": "Déconnexion"
     },
     "artworks": {

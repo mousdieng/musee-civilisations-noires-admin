@@ -109,7 +109,7 @@ export default function AdminDashboard() {
               <div className="text-3xl font-serif italic text-yellow-400">MCN</div>
               <div className="border-l border-gray-700 pl-4">
                 <h1 className="text-2xl font-bold text-white uppercase tracking-wider">Administration</h1>
-                <p className="text-sm text-gray-400">Gestion des œuvres</p>
+                <p className="text-sm text-gray-400">{t('title')}</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
@@ -169,7 +169,7 @@ export default function AdminDashboard() {
               </div>
               <div>
                 <div className="text-3xl font-bold text-yellow-400">{stats.featured}</div>
-                <div className="text-sm text-gray-400 uppercase tracking-wider">Œuvres vedettes</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wider">{t('featuredArtworks')}</div>
               </div>
             </div>
           </div>
@@ -183,7 +183,7 @@ export default function AdminDashboard() {
               </div>
               <div>
                 <div className="text-3xl font-bold text-yellow-400">{stats.categories}</div>
-                <div className="text-sm text-gray-400 uppercase tracking-wider">Catégories</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wider">{t('categories')}</div>
               </div>
             </div>
           </div>
@@ -191,7 +191,7 @@ export default function AdminDashboard() {
 
         {/* Actions */}
         <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800 mb-8">
-          <h2 className="text-xl font-bold text-white mb-4 uppercase tracking-wider">Actions rapides</h2>
+          <h2 className="text-xl font-bold text-white mb-4 uppercase tracking-wider">{t('quickActions')}</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <Link
               href={`/${locale}/artworks`}
@@ -220,7 +220,7 @@ export default function AdminDashboard() {
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
               </svg>
-              Codes QR
+              {t('qrCodes')}
             </Link>
           </div>
         </div>
@@ -228,20 +228,20 @@ export default function AdminDashboard() {
         {/* Recent Artworks */}
         <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800">
           <div className="flex items-center justify-between mb-6">
-            <h2 className="text-xl font-bold text-white uppercase tracking-wider">Œuvres récentes</h2>
+            <h2 className="text-xl font-bold text-white uppercase tracking-wider">{t('recentArtworks')}</h2>
             <Link href={`/${locale}/artworks`} className="text-yellow-400 hover:text-yellow-300 text-sm font-medium">
-              Voir tout →
+              {t('viewAll')} →
             </Link>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full">
               <thead>
                 <tr className="border-b border-gray-800">
-                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">ID</th>
-                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">Titre</th>
-                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">Catégorie</th>
-                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">Culture</th>
-                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">Actions</th>
+                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">{t('tableId')}</th>
+                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">{t('tableTitle')}</th>
+                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">{t('tableCategory')}</th>
+                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">{t('tableCulture')}</th>
+                  <th className="text-left py-3 px-4 text-sm font-semibold text-gray-400 uppercase tracking-wider">{t('tableActions')}</th>
                 </tr>
               </thead>
               <tbody>

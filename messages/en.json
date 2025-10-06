@@ -167,15 +167,23 @@
       "connectionError": "Connection error"
     },
     "dashboard": {
-      "title": "Dashboard",
+      "title": "Artworks Management",
       "welcome": "Welcome",
       "totalArtworks": "Total artworks",
-      "activeQRCodes": "Active QR codes",
-      "recentActivity": "Recent activity",
+      "featuredArtworks": "Featured artworks",
+      "categories": "Categories",
+      "quickActions": "Quick actions",
+      "recentArtworks": "Recent artworks",
       "addArtwork": "Add artwork",
       "manageArtworks": "Manage artworks",
       "manageQRCodes": "Manage QR codes",
+      "qrCodes": "QR codes",
       "viewAll": "View all",
+      "tableId": "ID",
+      "tableTitle": "Title",
+      "tableCategory": "Category",
+      "tableCulture": "Culture",
+      "tableActions": "Actions",
       "logout": "Logout"
     },
     "artworks": {

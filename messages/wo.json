@@ -167,15 +167,23 @@
       "connectionError": "Njumte ci connexion"
     },
     "dashboard": {
-      "title": "Plateau",
+      "title": "Gestion liggéey yi",
       "welcome": "Dalal ak jamm",
       "totalArtworks": "Liggéey yi lépp",
-      "activeQRCodes": "Kod QR yu bari",
-      "recentActivity": "Liggéey yu mujj",
+      "featuredArtworks": "Liggéey yu bees",
+      "categories": "Xeet yi",
+      "quickActions": "Jëf yu gaaw",
+      "recentArtworks": "Liggéey yu mujj",
       "addArtwork": "Yokk liggéey",
       "manageArtworks": "Gérer liggéey yi",
       "manageQRCodes": "Gérer kod QR yi",
+      "qrCodes": "Kod QR yi",
       "viewAll": "Xool lépp",
+      "tableId": "ID",
+      "tableTitle": "Tur",
+      "tableCategory": "Xeet",
+      "tableCulture": "Aadaa",
+      "tableActions": "Jëf",
       "logout": "Génn"
     },
     "artworks": {
